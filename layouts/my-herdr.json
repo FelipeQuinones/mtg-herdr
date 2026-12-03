@@ -104,7 +104,7 @@
                     "height": 30,
                     "position": "top"
                   },
-                  "background": "background",
+                  "background": "#00000000",
                   "border": {
                     "width": 1,
                     "color": "border"
@@ -117,6 +117,10 @@
                   "gap": 8,
                   "lone": true
                 }
+              },
+              "background": {
+                "image": "backgrounds/vivi.png",
+                "fit": "cover"
               }
             },
             {
@@ -183,5 +187,6 @@
   "traffic_lights": [
     12,
     16
-  ]
+  ],
+  "terminal_opacity": 0.7
 }
