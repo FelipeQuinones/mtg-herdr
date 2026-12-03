@@ -32,6 +32,9 @@ People pick a commander by switching layouts (`Ctrl+Shift+L`, or Settings).
   sets how bright the art is in the gaps between them. Optional.
 - Tint the glass with the theme's background hue (`#0e1626` → `#0e1626b3`) so
   the window reads as one palette.
+- Match the glass alpha to the art's brightness: dark art reads well at `b3`
+  (70%); bright art needs `e0` (88%) on `chrome`, or the status bar text washes
+  out (Shorikai's pale sky did).
 
 ## Add a commander
 
