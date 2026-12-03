@@ -1,4 +1,4 @@
-# mtg-herder
+# mtg-herdr
 
 My personal interface for the [Herdr](https://herdr.dev) app: one layout per
 *commander* (art, theme, colors), mods, kept in git and copied into
