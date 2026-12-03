@@ -2,3 +2,4 @@
 gpui-kit.d.ts
 mods/my-pane/chars.js
 mods/my-tabs/chars.js
+mods/my-toast/chars.js

@@ -195,5 +195,6 @@
     12,
     16
   ],
-  "terminal_opacity": 0.7
+  "terminal_opacity": 0.7,
+  "toast": "my-toast"
 }
