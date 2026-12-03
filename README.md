@@ -7,6 +7,7 @@ mods, kept in git and copied into `~/.config/herdr-app`.
 layouts/my-herdr.json   the window: a clone of Herdr's `main`, using my mods
 mods/my-status/         the status bar: a clone of Herdr's `workspace-status`
 themes/                 my-*.json theme files, when I add one
+art/                    images, copied to ~/.config/herdr-app/my-art/ (not mine: see art/NOTICE.md)
 sync.sh                 copy into Herdr and check
 ```
 
@@ -27,3 +28,8 @@ herdr-app do layout.switch '{"name":"my-herdr"}'
   overwrite Herdr's own layouts and mods.
 - Edit here, not in `~/.config/herdr-app` (the copies get overwritten).
 - Herdr's guide: `~/.config/herdr-app/AGENTS.md`.
+
+## Art
+
+The images in `art/` are not mine and I claim no ownership of them. See
+[art/NOTICE.md](art/NOTICE.md).

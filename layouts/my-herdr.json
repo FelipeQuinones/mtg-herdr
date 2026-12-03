@@ -119,7 +119,7 @@
                 }
               },
               "background": {
-                "image": "backgrounds/vivi.png",
+                "image": "my-art/backgrounds/vivi.png",
                 "fit": "cover"
               }
             },
