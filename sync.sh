@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Copy this repo's layouts, mods and themes into Herdr's folder, then check the mods.
+#   ./sync.sh          copy once
+#   ./sync.sh --watch  copy again every second while you edit (Ctrl-C to stop)
+# Copies, not symlinks: Herdr loads symlinked files but doesn't hot-reload edits made through them (herdr-app 0.1.18).
+set -euo pipefail
+cd "$(dirname "$0")"
+H="${HERDR_APP_HOME:-$HOME/.config/herdr-app}"
+shopt -s nullglob
+
+# Only my-* names: a repo file named like a shipped one (main, spaces, tabs...) would overwrite Herdr's copy.
+for p in layouts/* mods/* themes/*; do
+  [[ $(basename "$p") == my-* ]] || { echo "refusing $p: name it my-*" >&2; exit 1; }
+done
+
+sync() {
+  for d in layouts mods themes; do
+    if [ -d "$d" ]; then rsync -a --exclude gpui-kit.d.ts "$d/" "$H/$d/"; fi
+  done
+}
+
+sync
+for m in mods/*/; do herdr-app check "$H/$m"; done
+herdr-app status | grep -A5 '"errors"'
+
+if [ "${1:-}" = --watch ]; then
+  echo "watching; Ctrl-C to stop"
+  while sleep 1; do sync; done
+fi
