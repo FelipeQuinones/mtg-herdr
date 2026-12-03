@@ -14,6 +14,8 @@ for p in layouts/* mods/* themes/*; do
 done
 
 sync() {
+  # Mods can't import from another mod's folder: my-agents/chars.js is the one source, copied (git ignores the copies).
+  for m in my-pane my-tabs; do cp mods/my-agents/chars.js "mods/$m/chars.js"; done
   # Images live under my-art/ in Herdr's folder, so they can't collide with Herdr's own files either.
   # Art first: a layout synced before its image would point at a missing file.
   if [ -d art ]; then rsync -a --exclude '*.md' art/ "$H/my-art/"; fi

@@ -1,2 +1,4 @@
 # Herdr rewrites this in every mod folder on start
 gpui-kit.d.ts
+mods/my-pane/chars.js
+mods/my-tabs/chars.js
