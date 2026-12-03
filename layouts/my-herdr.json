@@ -151,6 +151,13 @@
                       "content": {
                         "mod": "my-history"
                       }
+                    },
+                    {
+                      "id": "prs",
+                      "type": "block",
+                      "content": {
+                        "mod": "my-prs"
+                      }
                     }
                   ],
                   "active": "files"

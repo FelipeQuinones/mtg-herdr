@@ -8,6 +8,7 @@ layouts/my-herdr.json   the window: a clone of Herdr's `main`, using my mods
 mods/my-status/         the status bar: a clone of Herdr's `workspace-status`
 mods/my-tabs/           the tab bar: a clone of Herdr's `tabs`, plus a History button
 mods/my-history/        the History panel: the repo's git log as a graph
+mods/my-prs/            the PRs panel: the repo's open pull requests (via gh), click to open
 mods/my-agents/         the agents list: a clone of Herdr's `agents`; AI agents show an MTG character
                         (chars.js picks it; sync.sh copies chars.js into my-tabs, my-pane and my-toast)
 mods/my-pane/           the pane header: a clone of Herdr's `pane`, with the same characters
