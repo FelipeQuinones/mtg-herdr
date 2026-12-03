@@ -12,6 +12,9 @@ changing anything; `~/.config/herdr-app/herdr.d.ts` and
   change done until it passes. `herdr-app shot <file.png>` saves a screenshot of the window.
 - Every layout, mod and theme is named `my-*` (sync.sh refuses others), so
   nothing here can overwrite Herdr's shipped files.
+- Commanders (one look each: art, theme, window colors) live in `commanders/`;
+  read `commanders/AGENTS.md` before adding or changing a commander or the
+  layout's structure (`commanders/base.json`).
 - Commit messages use Conventional Commits: `type: summary` in lowercase,
   e.g. `feat: add clock to status bar`, `fix: ...`, `docs: ...`, `chore: ...`.
 - To start from a shipped mod or layout, clone it with Herdr, then move it here:
