@@ -6,6 +6,9 @@ mods, kept in git and copied into `~/.config/herdr-app`.
 ```
 layouts/my-herdr.json   the window: a clone of Herdr's `main`, using my mods
 mods/my-status/         the status bar: a clone of Herdr's `workspace-status`
+mods/my-tabs/           the tab bar: a clone of Herdr's `tabs`, plus a History button
+mods/my-history/        the History panel: the repo's git log as a graph
+tests/                  node tests/<file> for the mods' plain-JS parts
 themes/                 my-*.json theme files, when I add one
 sync.sh                 copy into Herdr and check
 ```
