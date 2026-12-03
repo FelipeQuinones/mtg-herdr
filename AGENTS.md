@@ -1,4 +1,4 @@
-# my-herdr
+# mtg-herder
 
 My personal Herdr interface: a layout, mods and themes. Read
 `~/.config/herdr-app/AGENTS.md` for how Herdr layouts and mods work before

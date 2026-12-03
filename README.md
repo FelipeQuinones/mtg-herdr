@@ -1,4 +1,4 @@
-# my-herdr
+# mtg-herder
 
 My personal interface for the [Herdr](https://herdr.dev) app: a layout and
 mods, kept in git and copied into `~/.config/herdr-app`.
