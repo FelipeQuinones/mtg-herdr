@@ -304,7 +304,7 @@ export default class Agents extends View {
     const chars = assignChars(agents().map((x) => x.address));
     const row = (a, i, subs = []) => {
       // AI agents show their MTG character; anything else keeps its program icon.
-      const pic = a.program?.agent && chars.has(a.address) ? image(charPath(chars.get(a.address))).w(32).h(32).flex_none() : icon(a.program, 16, t.foreground);
+      const pic = a.program?.agent && chars.has(a.address) ? image(charPath(chars.get(a.address))).w(32).h(32).flex_none().when(a.status === "working", (el) => el.relative().loop("top", { from: 0, to: -2, period: 700 })) : icon(a.program, 16, t.foreground);
       const more = detail.get(a.address);
       // An agent on another machine (`vps/t7`) says which.
       const machine = a.address.includes("/") ? a.address.split("/")[0] : null;

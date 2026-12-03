@@ -120,7 +120,7 @@ export default class Tabs extends View {
         })
         .on_mouse_down("right", (_e, cx) => { cx.stop_propagation(); openOverlay({ mod: "menu", kind: "popup", width: 200, props: { tab: "tab", target: { id: c.id, space: space.id } } }); })
         // A tab led by an AI agent shows that agent's MTG character instead of its program icon.
-        .when(Boolean(program?.agent && chars.has(lead.terminal)), el => el.child(image(charPath(chars.get(lead.terminal))).size(18)))
+        .when(Boolean(program?.agent && chars.has(lead.terminal)), el => el.child(image(charPath(chars.get(lead.terminal))).size(18).when(c.status === "working", (el) => el.relative().loop("top", { from: 0, to: -1, period: 700 }))))
         .when(Boolean(program?.icon) && !(program?.agent && chars.has(lead.terminal)), el => el.child(program.tint ? svg(program.icon).size(14).text_color(t.muted) : image(program.icon).size(14)))
         .child(div().max_w(170).truncate().child(c.zoomed ? `${name} Z` : name))
         .when(c.status === "working", el => el.child(svg("mods/workspace-chrome/spinner.svg").size(12).flex_none().text_color(t.working).spin(900)))

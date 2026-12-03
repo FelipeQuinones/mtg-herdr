@@ -63,7 +63,7 @@ export default class Pane extends View {
     if (!p) return div();
     const name = p.name || ((p.program?.agent || p.program?.shell) && p.program.name) || p.title || p.program?.name || "shell";
     const chars = assignChars(agents().map((a) => a.address));
-    const pic = p.program?.agent && chars.has(p.terminal) ? image(charPath(chars.get(p.terminal))).w(18).h(18).flex_none() : icon(p.program, 14, t.dim);
+    const pic = p.program?.agent && chars.has(p.terminal) ? image(charPath(chars.get(p.terminal))).w(18).h(18).flex_none().when(p.status === "working", (el) => el.relative().loop("top", { from: 0, to: -1, period: 700 })) : icon(p.program, 14, t.dim);
     const st = p.status;
     const pane = p.pane;
     const bottom = paneFrame(layout())?.header?.position === "bottom";
