@@ -19,7 +19,8 @@ sync() {
   # Images live under my-art/ in Herdr's folder, so they can't collide with Herdr's own files either.
   # Art first: a layout synced before its image would point at a missing file.
   if [ -d art ]; then rsync -a --exclude '*.md' art/ "$H/my-art/"; fi
-  for d in layouts mods themes; do
+  # Themes before layouts: a layout naming a theme that hasn't arrived yet is rejected.
+  for d in themes mods layouts; do
     if [ -d "$d" ]; then rsync -a --exclude gpui-kit.d.ts "$d/" "$H/$d/"; fi
   done
 }

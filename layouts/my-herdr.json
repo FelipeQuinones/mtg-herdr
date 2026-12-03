@@ -169,7 +169,7 @@
           ],
           "padding": 8,
           "gap": 8,
-          "background": "#0d0f1440"
+          "background": "#0e162640"
         },
         {
           "id": "status",
@@ -205,7 +205,9 @@
   "terminal_opacity": 0.7,
   "toast": "my-toast",
   "colors": {
-    "chrome": "#0d0f14b3",
-    "background": "#0d0f14cc"
-  }
+    "chrome": "#0e1626b3",
+    "background": "#0e1626cc",
+    "accent": "#4aa8ff"
+  },
+  "theme": "my-izzet"
 }

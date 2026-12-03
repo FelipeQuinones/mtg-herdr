@@ -14,7 +14,7 @@ mods/my-agents/         the agents list: a clone of Herdr's `agents`; AI agents 
 mods/my-pane/           the pane header: a clone of Herdr's `pane`, with the same characters
 mods/my-toast/          notifications as cards: the agent's character and a mana-colored stripe
 tests/                  node tests/<file> for the mods' plain-JS parts
-themes/                 my-*.json theme files, when I add one
+themes/my-izzet.json    the colors: an Izzet (blue and red) theme, used by my-herdr
 art/                    images, copied to ~/.config/herdr-app/my-art/ (not mine: see art/NOTICE.md)
 sync.sh                 copy into Herdr and check
 ```
